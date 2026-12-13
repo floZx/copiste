@@ -43,6 +43,6 @@ puis lecture d'un PDF) ne tourne qu'avec `COPISTE_INTEGRATION=<dossier de travai
 
 ## Licences
 
-ScannerCore est sous GPL-3.0, copisteria et copista-2m sous Apache-2.0, ONNX Runtime sous MIT. Copiste télécharge
+Le code de Copiste est sous licence MIT (voir [LICENSE](LICENSE)). ScannerCore est sous GPL-3.0, copisteria et copista-2m sous Apache-2.0, ONNX Runtime sous MIT. Copiste télécharge
 et compile ScannerCore sur le Mac de l'utilisateur ; pour un usage personnel, rien d'autre à faire. Distribuer
 Copiste avec ScannerCore intégré imposerait de publier son code sous GPL.
