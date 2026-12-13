@@ -1,0 +1,358 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		14D93EBCA0B90277FCC30C81 /* CopisteCore in Frameworks */ = {isa = PBXBuildFile; productRef = 24A928FA11791E453A829DE5 /* CopisteCore */; };
+		27F46A573FFDC4B527BC01D1 /* CopisteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A7D00DD4DC80F9192506AD /* CopisteApp.swift */; };
+		547B1F20B40928ACFCBDD716 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D3B9662C8F648015056D820 /* AppModel.swift */; };
+		A78E602BCE5F37BCDDF4C0BF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C185534C78CD8FE1CC2D98BD /* Assets.xcassets */; };
+		C960B05194A8AE31622B5B84 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C55F30BA073D353410982D65 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		37E3AEA1551DC653A665D2F2 /* CopisteCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = CopisteCore; path = Packages/CopisteCore; sourceTree = SOURCE_ROOT; };
+		834BD7FEE88E793F3D01A868 /* Copiste.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Copiste.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		83A7D00DD4DC80F9192506AD /* CopisteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CopisteApp.swift; sourceTree = "<group>"; };
+		8D3B9662C8F648015056D820 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		C185534C78CD8FE1CC2D98BD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C55F30BA073D353410982D65 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F01F399D88EE19CFC0042D72 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		92E73B664DAFEEA12C1D30AE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				14D93EBCA0B90277FCC30C81 /* CopisteCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0DB3EBA544A67A6AE6584566 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				834BD7FEE88E793F3D01A868 /* Copiste.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		409367DB3BAF027267719FB9 = {
+			isa = PBXGroup;
+			children = (
+				BFBE37316254947957FAA60A /* Copiste */,
+				7A5D2E527DC73BE51FA57BA4 /* Packages */,
+				0DB3EBA544A67A6AE6584566 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7A5D2E527DC73BE51FA57BA4 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				37E3AEA1551DC653A665D2F2 /* CopisteCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		BFBE37316254947957FAA60A /* Copiste */ = {
+			isa = PBXGroup;
+			children = (
+				8D3B9662C8F648015056D820 /* AppModel.swift */,
+				C185534C78CD8FE1CC2D98BD /* Assets.xcassets */,
+				C55F30BA073D353410982D65 /* ContentView.swift */,
+				83A7D00DD4DC80F9192506AD /* CopisteApp.swift */,
+				F01F399D88EE19CFC0042D72 /* Info.plist */,
+			);
+			path = Copiste;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8C49E49FAA50CD1EC203D200 /* Copiste */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 19BEE228CE1D07D53165CAE8 /* Build configuration list for PBXNativeTarget "Copiste" */;
+			buildPhases = (
+				208F9820F5EECB4C8383011C /* Sources */,
+				205F863CE5F98FCF793240EF /* Resources */,
+				92E73B664DAFEEA12C1D30AE /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Copiste;
+			packageProductDependencies = (
+				24A928FA11791E453A829DE5 /* CopisteCore */,
+			);
+			productName = Copiste;
+			productReference = 834BD7FEE88E793F3D01A868 /* Copiste.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E1462FDEBCA6D56AE90C8123 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					8C49E49FAA50CD1EC203D200 = {
+						DevelopmentTeam = MU7FWH2RY4;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C3CFDC3F9812BD32BFFAC24B /* Build configuration list for PBXProject "Copiste" */;
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				fr,
+			);
+			mainGroup = 409367DB3BAF027267719FB9;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				07BF00BF9381474917645792 /* XCLocalSwiftPackageReference "Packages/CopisteCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0DB3EBA544A67A6AE6584566 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8C49E49FAA50CD1EC203D200 /* Copiste */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		205F863CE5F98FCF793240EF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A78E602BCE5F37BCDDF4C0BF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		208F9820F5EECB4C8383011C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				547B1F20B40928ACFCBDD716 /* AppModel.swift in Sources */,
+				C960B05194A8AE31622B5B84 /* ContentView.swift in Sources */,
+				27F46A573FFDC4B527BC01D1 /* CopisteApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		820766F3F19B5E1204E88321 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Copiste/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "fr.presence-informatique.copiste";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A06A9EDB88B615F94640CDE1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Copiste/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "fr.presence-informatique.copiste";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		E7C7BADE9D0D4292C57CA6DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = MU7FWH2RY4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FA3CD72E16ADB043B92E6D8B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = MU7FWH2RY4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		19BEE228CE1D07D53165CAE8 /* Build configuration list for PBXNativeTarget "Copiste" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				820766F3F19B5E1204E88321 /* Debug */,
+				A06A9EDB88B615F94640CDE1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C3CFDC3F9812BD32BFFAC24B /* Build configuration list for PBXProject "Copiste" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7C7BADE9D0D4292C57CA6DC /* Debug */,
+				FA3CD72E16ADB043B92E6D8B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		07BF00BF9381474917645792 /* XCLocalSwiftPackageReference "Packages/CopisteCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/CopisteCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		24A928FA11791E453A829DE5 /* CopisteCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CopisteCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E1462FDEBCA6D56AE90C8123 /* Project object */;
+}
